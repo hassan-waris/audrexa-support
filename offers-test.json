@@ -1,0 +1,16 @@
+{
+  "offers": [
+    {
+      "id": "test1",
+      "title": "Test Offer",
+      "message": "Only builds run from Xcode see this.",
+      "button": "Get Lifetime",
+      "product": "lifetime",
+      "pill": "Test: 60% off Lifetime",
+      "symbol": "sparkles",
+      "starts": "2026-12-27",
+      "ends": "2027-12-31",
+      "audience": "free"
+    }
+  ]
+}
