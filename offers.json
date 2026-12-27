@@ -1,0 +1,16 @@
+{
+  "offers": [
+    {
+      "id": "newyear2027",
+      "title": "New Year Offer",
+      "message": "Lifetime Premium is 60% off until 7 January. One payment and it's yours for good.",
+      "button": "Get Lifetime",
+      "product": "lifetime",
+      "pill": "New Year: 60% off Lifetime",
+      "symbol": "sparkles",
+      "starts": "2026-12-31",
+      "ends": "2027-01-07",
+      "audience": "free"
+    }
+  ]
+}
